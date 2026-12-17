@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { BookingForm } from "./booking-form";
+import { HeroMedia } from "./hero-media";
 import { ImageCycle } from "./image-cycle";
 
 const FH_BASE = "https://fareharbor.com/embeds/book/kilpisreindeer";
@@ -133,27 +134,7 @@ export default function Home() {
       </header>
 
       <section className="hero" id="top" aria-labelledby="hero-title">
-        <ImageCycle
-          images={{
-            primary: "/farm/feeding-winter.webp",
-            secondary: "/farm/sleigh-team.webp",
-          }}
-          alt="Guests meeting reindeer during a winter visit at the family farm"
-          priority
-          sizes="100vw"
-        />
-        <video
-          className="hero-video"
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="metadata"
-          poster="/farm/feeding-winter.webp"
-          aria-hidden="true"
-        >
-          <source src="/farm/three-video-hero-loop.mp4" type="video/mp4" />
-        </video>
+        <HeroMedia />
         <div className="hero-scrim" />
 
         <div className="hero-content shell">
